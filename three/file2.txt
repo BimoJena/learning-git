@@ -1,0 +1,4 @@
+this is file 2
+
+this is purple mode from master
+new fixes in master branch

@@ -1,0 +1,113 @@
+git & github
+- git ek software hai
+- github ek online service hai
+
+
+============== GIT ================
+
+git config --global user.email "bimo@gmail.com" ===> isse email set kar skte hai 
+
+git branch -m development ===> branch ka name change kar skte hai
+
+.git ek hidden folder hai
+
+ls -la karenge to git folder visible ho jaaega
+fir cd .git kar k folder k ander jaa sakte hai
+
+====> agr check krna hai ki konsi hai file hai or konsi folder
+
+file k aage dash (-) hoga
+folder k aage (d) likha hoga
+
+command: ls-l (list longlisting)
+
+
+
+===================================================================
+write  add  commit
+=================================================================== 
+
+flow chart of git commands
+
+- git init karo
+- git add karo (isse staging area me aa gya)
+- git commit karo (to wo repo me chla gya) but locally hua h av tk sb sirf mere system pe
+- git push karo (isse ab wo github me chala jaaega)
+
+========= TO ADD =================================================
+
+git add .         ====> saare files add ho rhe h 
+git add <filename> <filename> ====> specific files add honge
+
+
+=================================================================
+
+file ko unstage krne k liye
+
+
+git rm --cached <filename> ab isse wo file untrack ho jaaegi
+
+=================================================================
+
+git commit -m "message"
+
+-m is important for message
+
+==================================================================
+
+git log -> isse commit k details aa jaenge with SHA id
+git log --oneline -> thoda chota kr deta hai oneliner bas
+
+===================================================================
+
+atomic commit
+
+bhai jb chota kaam v ho na commit kr de 
+wait matt kr ki tu bht kaam kr lega fir commit karega
+
+benifits: piche jaane me easy hoga qki checkpoints hai harr commit to easy hai
+
+========================================================
+
+.gitignore file
+
+- used to add files jo jo hume add push nahi krna hamare repo me use yaha daal do
+
+========================================================
+
+.gitkeep file
+
+empty folders kbhi repo me push add nahi hote unhe add krna h to unme ek .gitkeep file bana do
+
+=========================================================
+
+Internals of git commands
+
+commit ---> tree ---> blob
+
+- git log --oneline
+- git show -s --pretty=raw <commit-hash-id>  // isse commit kiye hue k ander k material mil jaaenge ander ka tree
+- git ls-tree <tree-id> // isse mujhe uss commit k baad kya kya file commit hui thi wo mil jaaega unka blob milega
+- git show <blob-id>   //  isse mujhe pata chl jaaega ki uss commit k time uss file me kya content tha
+
+
+with all this tool i can go inside every comment and i can check what was there earlier
+
+===================================================================
+
+GIT BRANCH commands
+
+- git branch // saare branch ka naam bata dega aur main branch k aage star laga hoga
+- git branch -m <new-branch-name> // main branch ka naam badal skte ho
+- git branch <new-branch-name> // create a new branch without affecting the main branch
+- git switch <branch-name> // isse main branch ko switch kiya jaa skta hai jo naam doge usko main branch bana dega
+- git switch -c <branch-name> // automatically create a new branch and get switched to that branch
+- git checkout <branch-name> // check karega branch ko but make sure ki branch phle se exist krti ho
+
+- git merge <branch-name> // jo bhi branch name likhoge wo merge ho jaaegi main branch k saath
+- git branch -m <old-branch-name><new-branch-name> // rename the branch 
+- git branch -d dummy // delete the branch
+
+
+
+

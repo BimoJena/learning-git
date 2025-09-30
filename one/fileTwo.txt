@@ -1,0 +1,6 @@
+this is my file two
+hello bro
+
+commit in second file
+
+update in fileTwo

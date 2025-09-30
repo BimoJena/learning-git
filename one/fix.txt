@@ -1,0 +1,4 @@
+this is fixed file after bugs
+
+second bug detected and fixed
+third bug fixed
